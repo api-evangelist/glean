@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Glean is an AI-powered work assistant and enterprise search platform that connects to a company's apps and data sources to provide unified search, generative answers, and autonomous agents grounded in enterprise knowledge. Glean exposes a Client API for end-user features (search, chat, agents, answers), an Indexing API for ingesting custom data sources, and Admin and Activity APIs for governance and observability.
+Glean is an enterprise AI platform that connects company knowledge, powers search, answers, and AI agents, and helps every team work faster. It integrates with a wide range of apps and data sources, providing unified search, generative answers, and autonomous agents grounded in enterprise knowledge. The platform offers Client, Indexing, Admin, and Activity APIs for developers and administrators.
 
 **Areas:** Agents · Artificial Intelligence · Answers · Chat · Connectors · Enterprise Search · Generative AI · Indexing · Knowledge · RAG · Search · Work Assistant
 
@@ -130,6 +130,12 @@ Postman and Open Collection request collections.
 - [Glean Client REST activity tools API](https://apis.io/collections/glean/open-glean-tools-api/)
 - [Glean Client REST activity verification API](https://apis.io/collections/glean/open-glean-verification-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Glean API Rules](https://apis.io/rules/glean/glean-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -162,29 +168,28 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.glean.com/)
-- [Documentation](https://developers.glean.com/api-info/client/getting-started)
+- [Getting started](https://developers.glean.com/api-info/client/getting-started/basic-usage)
 - [Pricing](https://www.glean.com/pricing)
 - [Support](https://help.glean.com/)
 - [Changelog](https://developers.glean.com/changelog)
 - [Blog](https://www.glean.com/blog)
-- [Terms of service](https://www.glean.com/legal/customer-terms-of-service)
-- [Privacy policy](https://www.glean.com/legal/privacy-policy)
+- [Security](https://www.glean.com/platform/security)
 - [Status](https://status.glean.com/)
 
 ## API Evangelist rating
 
-**Kin Score 23.0** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 24.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 52.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 52.4 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 18.4 |
+| Access clarity | 19.1 |
 
-**Agent readiness 28.1** — agent-aware
+**Agent readiness 30.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,6 +214,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.9** — AI & Biometrics
 
